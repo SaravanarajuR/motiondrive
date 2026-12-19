@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" data-type="software" data-radius="soft" data-buttons="solid">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MotionDrive privacy policy</title>
+<meta name="description" content="What MotionDrive stores, what it sends and to whom, for the Android app and the Windows companion.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0a0d14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<style>
+:root {
+  --p-bg: #0a0d14; --p-surface: #131824; --p-ink: #e9edf3; --p-muted: #8891a1;
+  --p-accent: #5ab9fc; --p-accent-ink: #0a0d14; --p-action: #5ab9fc; --p-action-ink: #0a0d14;
+  --p-inv-bg: #e9edf3; --p-inv-surface: #d7dbe1; --p-inv-ink: #0a0d14; --p-inv-muted: #54575f;
+  --p-inv-accent: #0a0d14; --p-inv-accent-ink: #e9edf3; --p-inv-action: #0a0d14; --p-inv-action-ink: #e9edf3;
+  --font-display: "Host Grotesk", system-ui, sans-serif;
+  --font-text: "Host Grotesk", system-ui, sans-serif;
+  --display-weight: 500; --display-tracking: -0.035em; --display-tracking-xl: -0.04em;
+}
+.nav__logo img { width: 28px; height: 28px; }
+.doc { max-width: 720px; padding-block: calc(var(--nav) + var(--s-8)) var(--s-9); display: grid; gap: var(--s-5); }
+.doc h1 { font-size: var(--t-h2); }
+.doc h2 { font-size: var(--t-h3); margin-top: var(--s-5); }
+.doc ul { display: grid; gap: var(--s-2); padding-left: 1.2em; }
+.doc table { border-collapse: collapse; width: 100%; }
+.doc th, .doc td { text-align: left; vertical-align: top; padding: var(--s-3) var(--s-3) var(--s-3) 0; border-bottom: 1px solid var(--line); }
+.doc th { font-weight: 500; }
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="index.html"><img src="assets/logo.svg" alt="" width="28" height="28">MotionDrive</a>
+  </div>
+</header>
+<main id="top">
+  <div class="wrap">
+    <article class="doc">
+      <h1>MotionDrive privacy policy</h1>
+      <p class="muted">Effective 19 December 2026. Applies to the MotionDrive Android app (com.motiondrive.app) and the MotionDrive Windows companion.</p>
+      <p>MotionDrive turns your phone into a game controller for your own computer. It has no accounts, no advertising and no analytics of its own, and the developer receives no data from it.</p>
+
+      <h2>What stays on your devices</h2>
+      <ul>
+        <li><strong>Settings, controller layouts and profiles</strong> are stored on the phone.</li>
+        <li><strong>Paired computers:</strong> their names, public keys and last local network addresses are stored on the phone. The phone's private pairing key is encrypted by the Android Keystore. All of this is excluded from Android cloud backup.</li>
+        <li><strong>On the computer,</strong> the Windows companion stores its settings, its private pairing key (encrypted with Windows DPAPI) and the list of paired phones (names and public keys) in the MotionDrive folder of your Windows user profile.</li>
+        <li><strong>Controller input</strong> (steering angle, pedals, buttons) is sent only to a computer you paired and approved, over your local network, encrypted and authenticated. It is not recorded.</li>
+        <li><strong>Motion sensors</strong> (accelerometer, gyroscope) are read only while a controller screen or Test Lab is open, and only to compute steering.</li>
+      </ul>
+
+      <h2>Permissions on Android</h2>
+      <table>
+        <tr><th>Permission</th><th>Why</th></tr>
+        <tr><td>Internet</td><td>To talk to your computer on the local network. MotionDrive itself contacts no internet servers.</td></tr>
+        <tr><td>Camera</td><td>Only to scan the pairing QR code, and only after you open the scanner and allow it. Images are processed on the phone and never stored or sent.</td></tr>
+        <tr><td>Vibration</td><td>Haptic feedback.</td></tr>
+        <tr><td>Network state</td><td>Used by the QR scanner library.</td></tr>
+      </table>
+
+      <h2>Third-party component: Google ML Kit</h2>
+      <p>The QR code scanner uses Google ML Kit barcode scanning, which runs on the phone. According to Google, ML Kit may send Google device information (such as the model and Android version) and performance and usage metrics of the scanner, for diagnostics and analytics. It does not send camera images. Google says this data is encrypted in transit and not shared with third parties. See Google's <a class="link" href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a> and the <a class="link" href="https://policies.google.com/privacy">Google Privacy Policy</a>. Scanning is optional: you can pair from the list of discovered computers or by entering an address.</p>
+
+      <h2>Children</h2>
+      <p>MotionDrive is not directed at children and collects no personal information from anyone.</p>
+
+      <h2>Changes and contact</h2>
+      <p>Changes to this policy are published on this page with a new effective date. For questions, <a class="link" href="https://github.com/SaravanarajuR/motiondrive/issues">open an issue on GitHub</a> or contact the developer through the Google Play listing.</p>
+      <p><a class="link" href="index.html">Back to MotionDrive</a></p>
+    </article>
+  </div>
+</main>
+<script type="module" src="assets/system.js"></script>
+</body>
+</html>
