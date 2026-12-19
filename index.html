@@ -44,6 +44,16 @@
 <!-- page CSS: only what sits inside the visuals (the companion window, the phone and pairing panels) -->
 <style>
   .nav__logo img { width: 28px; height: 28px; }
+  /* Content-height sections: the client found full-screen sections too empty, so every section, the hero
+     and the closing footer size to what they hold instead of the kit's one-or-two-screen heights. */
+  main > :is(section, .section), footer.closing { height: auto !important; min-height: 0 !important; }
+  main > :is(section, .section):not(.hero), footer.closing { padding-top: var(--s-9); padding-bottom: var(--s-8); }
+  main > .hero > .wrap { height: auto; }
+  .hero--centred .hero__window { min-height: 360px; }
+  @media (max-width: 639px) {
+    main > :is(section, .section):not(.hero), footer.closing { padding-top: var(--s-8); padding-bottom: var(--s-7); }
+    .hero--centred .hero__window { min-height: 300px; }
+  }
   /* the Windows companion, drawn as live HTML in the hero */
   .md-win { border: 1px solid var(--line); border-radius: 16px; background: #10141d; overflow: hidden; text-align: left;
     box-shadow: 0 24px 60px -24px rgb(0 0 0 / .7); font-size: 14px; }
@@ -131,8 +141,7 @@
 </header>
 
 <main id="top">
-  <div class="bg-topglow">
-  <section class="hero hero--centred" data-enter aria-labelledby="hero-h">
+  <section class="hero hero--centred bg-topglow" data-enter aria-labelledby="hero-h">
     <div class="wrap"><div class="hero-text">
       <div class="hero__c">
         <a class="pill" href="#download"><span>Version 0.6.0</span><span class="muted">Free for Android and Windows</span></a>
@@ -164,7 +173,6 @@
       </div>
     </div></div>
   </section>
-  </div>
 
   <section class="section" id="setup" aria-labelledby="setup-h">
     <div class="wrap">
