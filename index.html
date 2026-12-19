@@ -272,7 +272,7 @@
         </div>
         <ul class="rows span-6 start-7">
           <li><span class="rows__name">Pairing you approve</span><p>The PC asks before any new phone connects, and both show the same 6-digit code.</p></li>
-          <li><span class="rows__name">Encrypted input</span><p>Every packet is sealed with ChaCha20-Poly1305 after an X25519 key exchange. Replays are dropped.</p></li>
+          <li><span class="rows__name">Encrypted input</span><p>Every packet is encrypted with keys made fresh for each session. Copied or replayed packets are ignored.</p></li>
           <li><span class="rows__name">Inputs let go on a drop</span><p>If the phone goes quiet for 250 ms, the PC releases every button, pedal and stick.</p></li>
           <li><span class="rows__name">Limited keyboard mode</span><p>For keyboard games it presses only keys from a fixed list, never the Windows key or the mouse.</p></li>
         </ul>

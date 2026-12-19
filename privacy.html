@@ -48,8 +48,8 @@
       <h2>What stays on your devices</h2>
       <ul>
         <li><strong>Settings, controller layouts and profiles</strong> are stored on the phone.</li>
-        <li><strong>Paired computers:</strong> their names, public keys and last local network addresses are stored on the phone. The phone's private pairing key is encrypted by the Android Keystore. All of this is excluded from Android cloud backup.</li>
-        <li><strong>On the computer,</strong> the Windows companion stores its settings, its private pairing key (encrypted with Windows DPAPI) and the list of paired phones (names and public keys) in the MotionDrive folder of your Windows user profile.</li>
+        <li><strong>Paired computers:</strong> their names, public keys and last local network addresses are stored on the phone. The phone's private pairing key is protected by Android's secure key storage. All of this is excluded from Android cloud backup.</li>
+        <li><strong>On the computer,</strong> the Windows companion stores its settings, its private pairing key (protected by Windows for your user account) and the list of paired phones (names and public keys) in the MotionDrive folder of your Windows user profile.</li>
         <li><strong>Controller input</strong> (steering angle, pedals, buttons) is sent only to a computer you paired and approved, over your local network, encrypted and authenticated. It is not recorded.</li>
         <li><strong>Motion sensors</strong> (accelerometer, gyroscope) are read only while a controller screen or Test Lab is open, and only to compute steering.</li>
       </ul>
